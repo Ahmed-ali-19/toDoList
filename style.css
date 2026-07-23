@@ -254,3 +254,154 @@ body {
 }
 
 
+
+/* Responsive */
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    .content {
+        width: 90%;
+        margin: 3rem auto;
+    }
+
+
+    .inputs {
+        width: 100%;
+    }
+
+
+    .inputs input {
+        width: 100%;
+    }
+
+
+    #category {
+        width: 100%;
+    }
+
+
+    #table {
+        width: 100%;
+    }
+
+}
+
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+
+    .content {
+        width: 92%;
+        margin: 2rem auto;
+    }
+
+
+    .header {
+        margin-bottom: 2rem;
+    }
+
+
+    .toDo {
+        width: 50px;
+        height: 50px;
+        font-size: 30px;
+    }
+
+
+    .text h1 {
+        font-size: 25px;
+    }
+
+
+    .text p {
+        font-size: 13px;
+    }
+
+
+
+    .inputs {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+
+    .inputs input,
+    #select_category,
+    #add {
+
+        width: 100%;
+        height: 50px;
+
+    }
+
+
+
+    #category {
+
+        padding: 15px;
+        margin-top: 2rem;
+
+    }
+
+
+
+    #category .categoryBtn {
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .categoryBtn button {
+
+        margin: 8px 5px;
+        padding: 12px;
+
+    }
+
+
+
+    /* Table */
+
+    #table {
+
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        width: 100%;
+
+    }
+
+
+    #table th,
+    #table td {
+
+        padding: 12px;
+
+    }
+
+
+
+    #edit,
+    #delete {
+
+        width: 38px;
+        height: 38px;
+
+    }
+
+
+
+    #after {
+
+        font-size: 14px;
+        margin-top: 20px;
+
+    }
+
+}
