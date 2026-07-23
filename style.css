@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+            background: #0b1120;
+
+
+    font-family: "Geist", sans-serif;
+}
+
+.content {
+    width: 70%;
+    margin: 4rem auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3.5rem;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+}
+
+.toDo {
+    width: 65px;
+    height: 65px;
+    color: #4b4de9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+  
+}
+
+.text h1 {
+    color: white;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.text p {
+    color: #cfcfcf;
+    margin-top: 6px;
+    font-size: 15px;
+}
+
+
+.inputs {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+}
+
+.inputs input , #select_category {
+    width: 500px;
+    height: 50px;
+    border: none;
+    outline: none;
+    background: #182235;
+    border: 1px solid #334155;
+    border-radius: 5px;
+    padding: 10px;
+    color: #fff;
+    font-size: 15px;
+}
+
+.inputs input::placeholder {
+    color: #64748b;
+}
+
+ #select_category {
+    width: 150px;
+    font-size: 14px;
+ }
+
+
+ #add {
+    width: 120px;
+    height: 50px;
+    border: none;
+    outline: none;
+    background-color: #3537b8;
+    font-size: 20px;
+    color: white;
+    border-radius: 5px;
+ }
+
+ #add span {
+    margin-left: 5px;
+ }
+
+  #add:hover {
+    background-color: #585aeb;
+  }
+
+#category {
+
+    width: 80%;
+    margin: 2rem auto 0 auto;
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+#category p {
+    color: white;
+    font-weight: 600;
+}
+
+#category .categoryBtn {
+        display: flex;
+}
+
+.categoryBtn button {
+    margin: 25px 7px 10px;
+    padding: 14px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.categoryBtn button i {
+    padding-right: 10px;
+}
+
+.categoryBtn button#all {
+    background: #4b4de926;
+    color: #6366f1;
+    border: 1px solid #6366f1;
+}
+
+.categoryBtn button#work {
+    background: #f59e0b26;
+    color: #f59e0b;
+    border: 1px solid #f59e0b;
+}
+
+.categoryBtn button#Personal {
+    background: #22c55e26;
+    color: #22c55e;
+    border: 1px solid #22c55e;
+}
+
+.categoryBtn button#Shopping {
+    background: #ed459926;
+    color: #ec4899;
+    border: 1px solid #ec4899;
+}
+
+.categoryBtn button#Study {
+    background: #3b82f626;
+    color: #3b82f6;
+    border: 1px solid #3b82f6;
+}
+
+
+.categoryBtn button#Other {
+    background: #64748b26;
+    color: #94a3b8;
+    border: 1px solid #94a3b8;
+}
+
+#table {
+    width: 80%;
+    margin: 30px auto;
+    color: white;
+    border-collapse: collapse;
+}
+
+#table th,
+#table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+}
+
+#table th {
+    color: #94a3b8;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+#table td {
+    color: #e2e8f0;
+}
+
+
+.circ {
+    margin-right: 5px;
+
+}
+
+#edit {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #22c55e;
+    background: #22c55e26;
+    color: #22c55e;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 5px;
+}
+    
+
+#edit:hover {
+    background: #22c55e;
+    color: #fff;
+    
+}
+
+
+#delete {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #ef4444;
+    background: #ef444426;
+    color: #ef4444;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 5px;
+    
+}
+
+#delete:hover {
+    background: #ef4444;
+    color: #fff;
+    
+}
+
+
+#after {
+    text-align: center;
+    color: rgb(248, 248, 248);
+    font-size: 16px;
+}
+
+#after span {
+    color: #a78bfa;
+}
+
+

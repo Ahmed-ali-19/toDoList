@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+        integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <div class="content">
+
+        <div class="header">
+
+            <div class="head">
+
+            <div class="toDo">
+                <i class="fa-solid fa-clipboard-list"></i>
+            </div>
+        <div class="text">
+        <h1>To Do List</h1>
+        <p>Organize your task and get thing done</p>
+        </div>
+
+        </div>
+
+
+
+
+        </div>
+
+        <div class="inputs">
+        <input id="input" type="text" placeholder="Enter a new task...">
+
+        <select id="select_category">
+        <option value="" selected disabled>Select category</option>
+        <option value="other">Other</option>
+        <option value="Work">💼 Work</option>
+        <option value="Personal">👤 Personal</option>
+        <option value="Shopping">🛒 Shopping</option>
+        <option value="Study">📚 Study</option>
+         </select>
+
+    <button onclick="" id="add"> <i class="fa-solid fa-plus"></i><span>Add</span></button>
+</div>
+
+
+<div id="category">
+    <p>category (Filter)</p>
+
+    <div class="categoryBtn">
+    <button onclick="allTask()" id="all">All</button>
+    <button onclick="workTask()" id="work"><i class="fa-solid fa-briefcase"></i>Work</button>
+    <button onclick="personalTask()" id="Personal"><i class="fa-solid fa-user"></i>Personal</button>
+    <button onclick="shoppingTask()" id="Shopping"><i class="fa-solid fa-cart-shopping"></i>Shopping</button>
+    <button onclick="studyTask()" id="Study"><i class="fa-solid fa-book-open"></i>Study</button>
+    <button onclick="otherTask()" id="Other">Other</button>
+    </div>
+
+
+</div>
+
+<table id="table">
+    <tr>
+        <th>Task</th>
+        <th>Category</th>
+        <th>Action</th>
+    </tr>
+
+
+        <tbody id="tbody">
+
+        </tbody>
+
+</table>
+
+
+<p id="after"></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+    
+</body>
+<script src="main.js"></script>
+</html>
