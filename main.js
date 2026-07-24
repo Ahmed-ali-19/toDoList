@@ -101,6 +101,8 @@ function remove(i){
         localStorage.setItem("tasks", JSON.stringify(tasks));
 
     showData();
+    funcAfter();
+
 }
 
 let mood = "create";
